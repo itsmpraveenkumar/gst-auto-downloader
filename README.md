@@ -62,7 +62,7 @@
   <p>If the extension's handling of data changes, this page will be updated and the date above changed.</p>
 
   <h2>Contact</h2>
-  <p>Questions about this policy: <a href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></p>
+  <p>Questions about this policy: <a href="mailto:itsmpraveenkumar@gmail.ccom">itsmpraveenkumar@gmail.ccom</a></p>
 
   <p><em>This extension is an independent tool. It is not made by, or affiliated with, the Goods and Services Tax Network (GSTN) or the Government of India.</em></p>
 </main>
